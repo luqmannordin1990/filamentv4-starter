@@ -37,9 +37,9 @@ class AppServiceProvider extends ServiceProvider
         }
 
          // Get the base URL
-         $baseUrl = url('/'); // Example: http://oa-dev.lppsa.gov.my/e-settled
+         $baseUrl = url('/'); // 
          $parsedUrl = parse_url($baseUrl);
-         $basePath = $parsedUrl['path'] ?? ''; // This will give you '/e-settled' or ''
+         $basePath = $parsedUrl['path'] ?? ''; // 
  
          if ($basePath !== '' && $basePath !== '/') {
              // If it's a subdirectory
